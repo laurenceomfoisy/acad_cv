@@ -146,13 +146,22 @@
     reference += format_date(fields, lang)
     reference += format_title(fields.title, lang)
 
+    // Avoid "?." / "!." when the title already ends with punctuation
+    let sep = if type(fields.title) == str and (fields.title.ends-with("?") or fields.title.ends-with("!")) { "" } else { "." }
+
     // Handle special case where the publication state is provided
     if "pubstate" in fields {
-      reference += [.]
+      // Name the journal for states where that is standard (R&R, forthcoming, in press);
+      // keep it hidden for "submitted"/"in preparation".
+      if fields.pubstate in ("rnr", "forthcoming", "inpress") and "parent" in fields and "title" in fields.parent {
+        reference += [#sep #emph(fields.parent.title).]
+      } else {
+        reference += [#sep]
+      }
     } else {
       // Add parent information such as the title of the journal or volume number
       if "parent" in fields and "title" in fields.parent {
-        reference += [. #emph(fields.parent.title)]
+        reference += [#sep #emph(fields.parent.title)]
         // Only add comma if volume or issue follows
         if "parent" in fields and ("volume" in fields.parent or "issue" in fields.parent) {
           reference += [,]

@@ -314,6 +314,24 @@ mfoisy24:
     author: ["Cloutier, Adrien", "Dufresne, Yannick", "Bibeau-Gagnon, Alexis"]
     publisher: "Les Presses de l'Université Laval"
     location: "Québec"
+mfoisyetal26rnr:
+  type: "article"
+  pubstate: rnr
+  title: "From Checkbox to Textbox: Can LLM-processed Open-Ended Questions Measure the Same Latent Variables as Traditional Closed-Ended Questions?"
+  tags: "planned"
+  author:
+    [
+      "M. Foisy, Laurence-Olivier",
+      "Pelletier, Camille",
+      "Proulx, Étienne",
+      "Cadieux, Hubert",
+      "Piral, Jules",
+      "Temporão, Mickael",
+      "Dufresne, Yannick",
+    ]
+  corresponding: true
+  parent:
+    title: "Political Science Research and Methods"
 gilbertetal24a:
   type: "article"
   pubstate: submitted
