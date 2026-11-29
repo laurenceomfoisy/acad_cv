@@ -5,6 +5,9 @@
   conference2:
     name: Conférence annuelle de l'Association canadienne de science politique
     action: PR
+  conference3:
+    name: "Séminaire de recherche étudiante d'automne du Groupe de recherche en communication politique (GRCP), Université de Montréal"
+    action: PR
 "2025":
   conference1:
     name: "Midwest Political Science Association: Annual Meeting Conference"

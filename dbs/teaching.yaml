@@ -13,6 +13,20 @@
       de: Quantitative Methodik
       en: Quantitative Methodology
       pt: Metodologia quantitativa
+  course2:
+    summer: T
+    name:
+      fr: Université Laval
+      jp: ラバル大学
+      de: Université Laval
+      en: Laval University
+      pt: Universidade Laval
+    study:
+      fr: L'intelligence artificielle et la recherche (ETI-7034)
+      jp: L'intelligence artificielle et la recherche (ETI-7034)
+      de: L'intelligence artificielle et la recherche (ETI-7034)
+      en: L'intelligence artificielle et la recherche (ETI-7034)
+      pt: L'intelligence artificielle et la recherche (ETI-7034)
   course1:
     summer: F
     name:

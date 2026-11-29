@@ -19,6 +19,20 @@ pelletieretal26:
   page-range: "241–262"
   serial-number:
     doi: "10.1080/13674676.2025.2576779"
+pelletieretal26b:
+  type: "article"
+  date: 2026
+  title: "Moving Off the Fence: Centrist Decline in Canadian Politics"
+  tags: "conf"
+  author:
+    [
+      "Pelletier, Camille",
+      "M. Foisy, Laurence-Olivier",
+      "Ouellet, Catherine",
+      "Dufresne, Yannick",
+    ]
+  parent:
+    title: "Séminaire de recherche étudiante d'automne du Groupe de recherche en communication politique (GRCP)"
 mfoisyetal26b:
   type: "article"
   date: 2026
@@ -218,7 +232,7 @@ pelletieretal24:
     title: "Conférence annuelle de l'Association canadienne de science politique"
 mfoisyetal23a:
   type: "article"
-  date: 2023
+  date: 2024
   title: "Ain't No Party Like a GPT Party: Assessing GPT-4 Political Alignment Classification Capabilities"
   tags: "conf"
   author:
@@ -235,7 +249,7 @@ mfoisyetal23a:
     title: "Southern Political Science Association Annual Meeting Conference"
 gilbertetal23:
   type: "article"
-  date: 2023
+  date: 2024
   title: "A Tale of Two Algorithms : Datagotchi vs ChatGPT in Predicting Vote Choices from Lifestyle Data"
   tags: "conf"
   author:
@@ -251,7 +265,7 @@ gilbertetal23:
     title: "Southern Political Science Association Annual Meeting Conference"
 vincentetal23:
   type: "article"
-  date: 2023
+  date: 2024
   title: "Confronting AI to Empirical Data : Exploring Gender and Ethnic Biases in ChatGPT's Responses"
   tags: "conf"
   author:
